@@ -65,14 +65,14 @@ Warning : when reloading your package (without reloading modularity, eg : Modula
 * func : the called_func that you passed to overwrite a function (using Modularity Overwrite methods)
 
 
-Warning : Using this function is not recommended as if the function is stored somewhere else, the function won't be overwritten correctly
+Warning : Using this function is not recommended as if the function is stored somewhere else, the function won't be overwritten correctly :
 ### Modularity.OverwritePackageFunction(package_name, func_name, called_func)
 * package_name : the package name where the function is
 * func_name : the func name
 * called_func : the function that will be called instead
 #### Returns the old function
 
-The old function still has to be passed into Unsubscribe and will disconnect the overwritten function too, the KnowEvents tables are not updated when using this function
+The old function still has to be passed into Unsubscribe and will disconnect the overwritten function too, the KnowEvents tables are not updated when using this function :
 ### Modularity.OverwriteEventFunction(event_func, called_func)
 * event_func : event function callback
 * called_func : the function that will be called instead
