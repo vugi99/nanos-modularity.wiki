@@ -57,7 +57,7 @@ Warning : when reloading your package (without reloading modularity, eg : Modula
 ### Modularity.GetENVValue(package_name, variable_name)
 * call Modularity.RefreshRegistryEnvs() before Getting some values
 
-### Modularity.SetENVValue(package_name, variable_name)
+### Modularity.SetENVValue(package_name, variable_name, value)
 * call Modularity.RefreshRegistryEnvs() before Setting some values
 #### Returns true on success
 
