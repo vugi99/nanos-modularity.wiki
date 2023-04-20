@@ -72,6 +72,7 @@ Warning : Using this function is not recommended as if the function is stored so
 * called_func : the function that will be called instead
 #### Returns the old function
 
+The old function still has to be passed into Unsubscribe and will disconnect the overwritten function too, the KnowEvents tables are not updated when using this function
 ### Modularity.OverwriteEventFunction(event_func, called_func)
 * event_func : event function callback
 * called_func : the function that will be called instead
